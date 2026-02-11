@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Output directories (generated text files)
+pdf_embedded/
+smarttext/
+smarttext2/
+
+# Temp/test files
+temp.txt
+temp2.txt
+test.pdf
+test_layout.txt
+test_smart.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
